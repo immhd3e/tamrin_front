@@ -1,0 +1,227 @@
+.container{
+    max-width: 80rem;
+    margin-right: auto;
+    margin-left: auto;
+    padding-right: 1rem;
+    padding-left: 1rem;
+}
+.mohtava{
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 1rem;
+}
+.myparents{
+    width: 22rem;
+    height: 24rem;
+    perspective: 800px;
+    box-shadow: 5px 5px 5px black;
+    position: relative;
+    overflow: hidden;
+   
+}
+.child{
+    background-color: rgb(244, 217, 217,0.5);
+    width: 22rem;
+    height: 24rem;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    transition: 400ms;
+    position: absolute;
+    top: 100%;
+    right: 0;
+}
+img{
+    width: inherit;
+    height: inherit;
+    object-fit: cover;
+}
+.my_title{
+    color: white;
+    transform: translatey(5.5rem);
+    opacity: 0;
+    transition: 300ms;
+    transition-delay: 300ms;
+}
+.my_txt{
+    margin-top: 3rem;
+    transform: translatey(5.5rem);
+    opacity: 0;
+    transition: 300ms;
+    transition-delay: 600ms;
+
+}
+.my_link{
+    flex-basis: 3.5rem;
+    text-decoration: none;
+    line-height: 3.5rem;
+    font-size: 1rem;
+    color: white;
+    background-color: lightskyblue;
+    margin: 3.5rem auto;
+    transform: translatey(5.5rem);
+    opacity: 0;
+    transition: 300ms;
+    transition-delay: 900ms;
+    background-color: #0050C8;
+    color:var(--color);
+     padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+}
+.child:hover>.my_title,
+.child:hover>.my_txt,
+.child:hover>.my_link{
+    transform: translateY(0);
+    opacity: 1;
+}
+.myparents:hover>.child{
+    top: 0;
+    right: 0;
+}
+.myparents2{
+    width: 22rem;
+    height: 24rem;
+    perspective: 800px;
+    box-shadow: 5px 5px 5px black;
+    position: relative;
+    overflow: hidden;
+    perspective: 800px;
+
+}
+.child2{
+    background-color: rgb(244, 217, 217,0.5);
+    width: 22rem;
+    height: 24rem;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 100%;
+    right: 0;
+}
+.my_img{
+    width: inherit;
+    height: inherit;
+    object-fit: cover;
+}
+.my_title2{
+    color: white;
+    transform: translatey(5.5rem);
+    opacity: 0;
+    transition: 300ms;
+    transition-delay: 300ms;
+}
+.my_txt2{
+    margin-top: 3rem;
+    transform: translatey(5.5rem);
+    opacity: 0;
+    transition: 300ms;
+    transition-delay: 600ms;
+
+}
+.my_link2{
+    flex-basis: 3.5rem;
+    text-decoration: none;
+    line-height: 3.5rem;
+    font-size: 1rem;
+    color: white;
+    background-color: lightskyblue;
+    margin: 3.5rem auto;
+    transform: translatey(5.5rem);
+    opacity: 0;
+    transition: 300ms;
+    transition-delay: 900ms;
+    background-color: #0050C8;
+    color:var(--color);
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+}
+.child2:hover>.my_title2,
+.child2:hover>.my_txt2,
+.child2:hover>.my_link2{
+    transform: translateY(0);
+    opacity: 1;
+}
+.myparents2:hover>.child2{
+    top: 3rem;
+    right: 0;
+}
+.myparents3{
+    width: 22rem;
+    height: 24rem;
+    perspective: 800px;
+    box-shadow: 5px 5px 5px black;
+    position: relative;
+    overflow: hidden;
+}
+.child3{
+    background-color: rgb(244, 217, 217,0.5);
+    width: 22rem;
+    height: 24rem;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    transition: 800ms;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: -1;
+    transform: rotatey(-180deg);
+}
+.my_img3{
+    width: inherit;
+    height: inherit;
+    object-fit: cover;
+    transition: 800ms;
+    backface-visibility: hidden;
+    
+}
+.myparents3:hover>.my_img3{
+    transform: rotatey(180deg);
+}
+.my_title3{
+    color: white;
+    transform: translatey(5.5rem);
+    opacity: 0;
+    transition: 300ms;
+    transition-delay: 300ms;
+}
+.my_txt3{
+    margin-top: 3rem;
+    transform: translatey(5.5rem);
+    opacity: 0;
+    transition: 300ms;
+    transition-delay: 600ms;
+
+}
+.my_link3{
+    flex-basis: 3.5rem;
+    text-decoration: none;
+    line-height: 3.5rem;
+    font-size: 1rem;
+    color: white;
+    background-color: lightskyblue;
+    margin: 3.5rem auto;
+    transform: translatey(5.5rem);
+    opacity: 0;
+    transition: 300ms;
+    transition-delay: 900ms;
+    background-color: #0050C8;
+    color:var(--color);
+     padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+}
+.myparents3:hover>.child3{
+    transform: rotatey(180deg);    
+
+}
+.myparents3:hover>.child3>.my_title3,
+.myparents3:hover>.child3>.my_txt3,
+.myparents3:hover>.child3>,.my_link3{
+    transform: translateY(0);
+    opacity: 1;
+
+}

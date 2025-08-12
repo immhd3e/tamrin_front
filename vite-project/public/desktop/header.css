@@ -1,0 +1,43 @@
+.container{
+    max-width: 80rem;
+    margin-right: auto;
+    margin-left: auto;
+    padding-right: 1rem;
+    padding-left: 1rem;
+}
+.first_item{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+}
+.menu{
+  display: flex;
+  align-items: center;
+}
+.mylogo{
+    margin-right: 1.5rem;
+}
+.myul{
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    display: flex;
+}
+.my_link{
+    text-decoration: none;
+    color: #081D43;
+    padding: 0 1rem;
+}
+.header__icon{
+    display: none;
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+.btn{
+    background-color: #0050C8;
+    color:var(--color);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+}
